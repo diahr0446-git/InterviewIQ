@@ -1,0 +1,25 @@
+cat > .gitignore <<'EOF'
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+instance/*.db
+instance/*.sqlite
+instance/*.sqlite3
+*.sqlite3
+*.db
+interviewiq.zip
+.DS_Store
+EOF
+.env*
+!.env.example
+.venv*/
+instance/
+*.db
+*.sqlite
+*.sqlite3
+*.zip
